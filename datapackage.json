@@ -1,0 +1,277 @@
+{
+  "name": "us-physician-npi-directory-sample",
+  "title": "US Physician & Clinician NPI-to-Email Directory — Masked Schema Samples",
+  "description": "1,617,149 distinct US Medicare-enrolled clinicians across 56 specialties (CMS 2026-10-30) with 30-column masked sample CSVs across 41 SMTP-verified specialties (140,037 verified clinician emails).",
+  "homepage": "https://doctor-email-list.com/npi-to-email",
+  "version": "2026.12.14",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "npi",
+    "physician-directory",
+    "healthcare-data",
+    "cms",
+    "nucc-taxonomy",
+    "npi-to-email",
+    "medical-specialties"
+  ],
+  "resources": [
+    {
+      "name": "catalog-specialties-2026",
+      "path": "data/catalog-specialties-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "nurse-practitioner-sample",
+      "path": "samples/nurse-practitioner-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "physician-assistant-sample",
+      "path": "samples/physician-assistant-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "physical-therapist-sample",
+      "path": "samples/physical-therapist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "internal-medicine-sample",
+      "path": "samples/internal-medicine-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "family-physician-sample",
+      "path": "samples/family-physician-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "crna-sample",
+      "path": "samples/crna-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "anesthesiologist-sample",
+      "path": "samples/anesthesiologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "obgyn-sample",
+      "path": "samples/obgyn-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "radiologist-sample",
+      "path": "samples/radiologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cardiologist-sample",
+      "path": "samples/cardiologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "emergency-physician-sample",
+      "path": "samples/emergency-physician-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "orthopedic-surgeon-sample",
+      "path": "samples/orthopedic-surgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "psychiatrist-sample",
+      "path": "samples/psychiatrist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "hospitalist-sample",
+      "path": "samples/hospitalist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "general-surgeon-sample",
+      "path": "samples/general-surgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "dermatologist-sample",
+      "path": "samples/dermatologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "neurologist-sample",
+      "path": "samples/neurologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "oncologist-sample",
+      "path": "samples/oncologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "ophthalmologist-sample",
+      "path": "samples/ophthalmologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "optometrist-sample",
+      "path": "samples/optometrist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "gastroenterologist-sample",
+      "path": "samples/gastroenterologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "clinical-psychologist-sample",
+      "path": "samples/clinical-psychologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "nephrologist-sample",
+      "path": "samples/nephrologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "podiatrist-sample",
+      "path": "samples/podiatrist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "pulmonologist-sample",
+      "path": "samples/pulmonologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "ent-sample",
+      "path": "samples/ent-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "urologist-sample",
+      "path": "samples/urologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "pediatrician-sample",
+      "path": "samples/pediatrician-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "physiatrist-sample",
+      "path": "samples/physiatrist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "endocrinologist-sample",
+      "path": "samples/endocrinologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "infectious-disease-physician-sample",
+      "path": "samples/infectious-disease-physician-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "rheumatologist-sample",
+      "path": "samples/rheumatologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "neurosurgeon-sample",
+      "path": "samples/neurosurgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "chiropractor-sample",
+      "path": "samples/chiropractor-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "radiation-oncologist-sample",
+      "path": "samples/radiation-oncologist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "pain-management-physician-sample",
+      "path": "samples/pain-management-physician-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "plastic-surgeon-sample",
+      "path": "samples/plastic-surgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cardiothoracic-surgeon-sample",
+      "path": "samples/cardiothoracic-surgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "vascular-surgeon-sample",
+      "path": "samples/vascular-surgeon-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "allergist-sample",
+      "path": "samples/allergist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "dentist-sample",
+      "path": "samples/dentist-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

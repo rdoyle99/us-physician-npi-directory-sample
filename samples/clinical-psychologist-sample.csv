@@ -1,0 +1,11 @@
+npi,first_name,middle_name,last_name,suffix,credential,gender,primary_specialty,secondary_specialties,facility_name,org_pac_id,org_size,address_1,address_2,city,state,zip,phone,med_school,grad_year,telehealth,accepts_medicare_assignment,location_count,states_practicing,org_count,email,email_source,email_status,email_verified_at,practice_domain
+1780105999,Kathleen,A,Breslin,,CP,F,CLINICAL PSYCHOLOGIST,,Brandywine Neuropsychology Associates Inc,8325283773,7,5 Christy Dr,Suite 207,Chadds Ford,PA,19317,(484) 841-6725,Other,2017,no,yes,1,PA,1,k•••••@•••••.com,pattern,ok,2026-12-05T20:41:02+00:00,bnadocs.com
+1932573771,Pilar,Nicole,Corcoran-Lozano,,CP,F,CLINICAL PSYCHOLOGIST,,John Muir Physician Network,6608789813,494,1450 Treat Blvd,Suite 320,Walnut Creek,CA,94597,(925) 296-9880,Other,2022,no,yes,1,CA,1,p•••••@•••••.com,pattern,ok,2026-12-05T20:42:13+00:00,johnmuirhealth.com
+1356137343,Leslie,Susan,Gaynor,,,F,CLINICAL PSYCHOLOGIST,,Vanderbilt University Medical Center,5092023416,3624,1301 Medical Ctr Dr,,Nashville,TN,37232,(615) 322-5000,Other,2021,no,yes,1,TN,1,l•••••@•••••.org,pattern,ok,2026-12-05T20:39:55+00:00,vumc.org
+1710931399,Jessica,G,Schairer,,CP,F,CLINICAL PSYCHOLOGIST,,,,,10850 Wilshire Blvd,Suite 550,Los Angeles,CA,90024,,Other,1977,yes,yes,1,CA,0,,,,,
+1164589883,Bronwen,Elizabeth,Williams,,CP,F,CLINICAL PSYCHOLOGIST,,,,,8 Hearthstone CT,,Rockville,MD,20854,,Other,1983,yes,yes,1,MD,0,,,,,
+1144776246,Katie,Holmes,Enney,,CP,F,CLINICAL PSYCHOLOGIST,,Katie Enney Psychologist Inc,0941580930,3,2512 Foothill Blvd,,La Crescenta,CA,91214,(818) 583-7134,Other,2013,yes,yes,1,CA,1,,,no_pattern,,drkatieenney.com
+1336391663,Mary,A,Marino,,,F,CLINICAL PSYCHOLOGIST,,,,,156 W 86th St,Apt 1A,New York,NY,10024,(917) 478-4816,Indiana University School of Medicine,1979,no,yes,1,NY,0,,,,,
+1356559637,Stephen,Kl,Chock,,,M,CLINICAL PSYCHOLOGIST,,,,,4888 Dexter Dr,Suite 300B,Plano,TX,75093,(469) 717-0662,Ohio State University College of Medicine,2008,no,yes,1,TX,0,,,,,
+1275684870,Leonard,,Skizynski,,PSY,M,CLINICAL PSYCHOLOGIST,,,,,21 S Randolph Ave,,Kissimmee,FL,34741,(407) 847-8375,Other,1985,no,yes,1,FL,0,,,,,
+1891334595,Ashley,Alayna,Maher,,CP,F,CLINICAL PSYCHOLOGIST,,Sheppard Pratt Physicians PA,8224937610,69,6501 N Charles St,,Baltimore,MD,21204,(410) 938-5000,Other,2018,no,yes,1,MD,1,,,catch_all_domain,,sheppardpratt.org
